@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morpheus :: The Job Market</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="rain"></canvas>
+
+  <main class="stage">
+    <section class="intro" id="intro">
+      <h1 class="glitch" data-text="MORPHEUS">MORPHEUS</h1>
+      <p class="subtitle">// the job market, unplugged</p>
+      <p class="lede">
+        This is your last chance. After this, there is no turning back.
+      </p>
+      <p class="prompt">You take the <strong>blue pill</strong> &mdash; the
+        listings end, you close the laptop and believe the market is fine.</p>
+      <p class="prompt">You take the <strong>red pill</strong> &mdash; you
+        stay in Wonderland, and I show you how deep the job market goes.</p>
+
+      <div class="pills">
+        <button class="pill pill-red" data-choice="red" aria-label="Take the red pill">
+          <span class="dot"></span>
+          Red Pill
+        </button>
+        <button class="pill pill-blue" data-choice="blue" aria-label="Take the blue pill">
+          <span class="dot"></span>
+          Blue Pill
+        </button>
+      </div>
+    </section>
+
+    <section class="result hidden" id="result">
+      <h2 id="result-title"></h2>
+      <p id="result-quote" class="quote"></p>
+
+      <div id="market" class="market hidden">
+        <h3>The Market &mdash; today</h3>
+        <ul class="ticker" id="ticker"></ul>
+        <p class="hint">Numbers are simulated. The choice is not.</p>
+      </div>
+
+      <button id="restart" class="link">&larr; reconsider</button>
+    </section>
+  </main>
+
+  <footer>
+    <span>// follow the white rabbit</span>
+  </footer>
+
+  <script src="morpheus.js"></script>
+</body>
+</html>
